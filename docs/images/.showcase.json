@@ -1,0 +1,145 @@
+{
+ "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+ "evidence": {
+  "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+  "inputs": {
+   "description": "Browser-only prototype that parses USPTO PTO/SB/16 cover sheet PDFs into a patent lifecycle tracker.",
+   "icon_sha256": "c5a527847827559583b6cb9e051b796f57a388bb5917c84dfd22572d14ebff48",
+   "language": "TypeScript",
+   "license": "MIT",
+   "override_sha256": null,
+   "owner": "CompleteTech-LLC",
+   "repo": "sb16-patent-lifecycle-client",
+   "topics": [
+    "complete-tech",
+    "patents",
+    "pdf-lib",
+    "react",
+    "typescript",
+    "uspto",
+    "vite"
+   ],
+   "type": "web-app",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "ea8dbdfef08367323043e98d314ed4dca14c3784a9b69fc68b86d59a61bac1b8"
+   },
+   "assets/banner.jpg": {
+    "sha256": "b90780e7cfaa463fc9f27091c4f8d8273c82dad3b9b004adb065f3dfaaa33d21"
+   },
+   "docs/images/banner.png": {
+    "sha256": "25942c137b3d4761ef876e416c189ee1de2570875ea808c8e5726fd40066be54"
+   },
+   "docs/images/card.svg": {
+    "sha256": "451fb2d3eb6282d387023aceabda25725c4e30efdf89857567c8790c1d7c5f4c"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "e900ae70d788553220c271fb1551d50f3bfa027bd003a7d14d55344707f23dda",
+ "inputs": {
+  "description": "Browser-only prototype that parses USPTO PTO/SB/16 cover sheet PDFs into a patent lifecycle tracker.",
+  "icon_sha256": "c5a527847827559583b6cb9e051b796f57a388bb5917c84dfd22572d14ebff48",
+  "language": "TypeScript",
+  "license": "MIT",
+  "override_sha256": null,
+  "owner": "CompleteTech-LLC",
+  "repo": "sb16-patent-lifecycle-client",
+  "topics": [
+   "complete-tech",
+   "patents",
+   "pdf-lib",
+   "react",
+   "typescript",
+   "uspto",
+   "vite"
+  ],
+  "type": "web-app",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 74711,
+   "chips": [
+    {
+     "box": [
+      520,
+      252.1,
+      99.5,
+      38
+     ],
+     "kind": "key",
+     "source": "cli",
+     "text": "Node.js"
+    },
+    {
+     "box": [
+      631.5,
+      252.1,
+      143.9,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Build scripts"
+    },
+    {
+     "box": [
+      787.4,
+      252.1,
+      77.0,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Docs"
+    }
+   ],
+   "fingerprint": "e900ae70d788553220c271fb1551d50f3bfa027bd003a7d14d55344707f23dda",
+   "icon_source": "cli",
+   "px": [
+    1280,
+    360
+   ],
+   "repository_id": 1262354805,
+   "scale": 1,
+   "sha256": "25942c137b3d4761ef876e416c189ee1de2570875ea808c8e5726fd40066be54"
+  },
+  "card.svg": {
+   "bytes": 28323,
+   "fingerprint": "e900ae70d788553220c271fb1551d50f3bfa027bd003a7d14d55344707f23dda",
+   "repository_id": 1262354805,
+   "sha256": "451fb2d3eb6282d387023aceabda25725c4e30efdf89857567c8790c1d7c5f4c"
+  }
+ },
+ "provenance": {
+  "fingerprint": "e900ae70d788553220c271fb1551d50f3bfa027bd003a7d14d55344707f23dda",
+  "first_run_at": "2026-11-30T15:11:10Z",
+  "last_changed_at": "2026-11-30T15:11:10Z",
+  "last_run_at": "2026-11-30T15:11:10Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "assets/banner.jpg",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "CompleteTech-LLC/sb16-patent-lifecycle-client",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
